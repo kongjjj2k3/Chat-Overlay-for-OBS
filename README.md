@@ -1,1 +1,1 @@
-# Chat-Overlay-for-OBS
+# Chat Overlay for OBS
