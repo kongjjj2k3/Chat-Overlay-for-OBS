@@ -47,7 +47,7 @@
 
 - Save the config file: Click Save Directly / Overwrite (or Download local-config.js and place it in the same directory as chat.html). The Live Preview of Generated local-config.js below shows your latest updated values.
 
-### 4. Add the Overlay as an OBS Browser Source and Troubleshoot
+### 4. Add the Overlay as an OBS Browser Source
 - Add a Browser source: In OBS's Sources dock, click + → Browser.
 
 - Enter the URL: Set URL to [http://127.0.0.1:8027/chat.html](http://127.0.0.1:8027/chat.html) (if you just updated local-config.js, check or click Refresh cache of current page).
