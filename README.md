@@ -28,3 +28,29 @@
 - Verification: The path field displays a valid Python 3.11 path with no version-incompatibility warnings.
 
 ![Chat-Overlay-for-OBS](pics/1.JPG) 
+
+### 2. Extract Chat_Overlay_for_OBS.zip and Load obs_chat_overlay_host.py
+- Return to the Scripts tab, click the + button in the bottom-left corner, and select obs_chat_overlay_host.py.
+
+- In the right-hand properties panel under Select chat.html, click Browse and choose chat.html inside the extracted folder.
+
+- If you edit obs_chat_overlay_host.py, click Restart Server or the reload icon below the scripts list.
+
+![Chat-Overlay-for-OBS](pics/2.JPG) 
+
+### 3. Generate local-config.js Using the Config Editor
+- To avoid manual syntax mistakes, manage settings through local-config-editor.html:
+
+- Open the editor: Launch local-config-editor.html in a browser.
+
+- Load and fill in settings: If you already have a local-config.js, click Open local-config.js to load existing values (Chrome and Edge support overwriting the original file directly). Enter your channel details (leave blank to disable a platform), and adjust message display duration (seconds), max message count, font size / font family / font weight, text shadow, per-platform colors, badge/icon visibility toggles, and blocklists as needed.
+
+- Save the config file: Click Save Directly / Overwrite (or Download local-config.js and place it in the same directory as chat.html). The Live Preview of Generated local-config.js below shows your latest updated values.
+
+### 4. Add the Overlay as an OBS Browser Source and Troubleshoot
+- Add a Browser source: In OBS's Sources dock, click + → Browser.
+
+- Enter the URL: Set URL to [http://127.0.0.1:8027/chat.html](http://127.0.0.1:8027/chat.html) (if you just updated local-config.js, check or click Refresh cache of current page).
+
+- Set dimensions: Configure Width and Height to match your layout (for example, 1920 × 1080 or adjusted to your scene), and leave the remaining options at their defaults.
+
