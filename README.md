@@ -18,7 +18,7 @@
 ---
 
 ## Installation Method
-### 1. Install Python 3.11 and Configure OBS on Windows 10
+### 1. Install Python 3.11 and Configure OBS
 - Built-in Python scripting support in OBS Studio generally requires a matching 64-bit Python build (Python 3.11.x x64 is recommended).
 
 - Install Python 3.11 (64-bit): Download the Python 3.11.x (64-bit) Windows installer from the official Python website and run it. Be sure to check Add python.exe to PATH during setup. Afterward, restarting your PC or OBS is recommended so environment variables and dynamic link libraries take effect.
@@ -46,6 +46,8 @@
 - Load and fill in settings: If you already have a local-config.js, click Open local-config.js to load existing values (Chrome and Edge support overwriting the original file directly). Enter your channel details (leave blank to disable a platform), and adjust message display duration (seconds), max message count, font size / font family / font weight, text shadow, per-platform colors, badge/icon visibility toggles, and blocklists as needed.
 
 - Save the config file: Click Save Directly / Overwrite (or Download local-config.js and place it in the same directory as chat.html). The Live Preview of Generated local-config.js below shows your latest updated values.
+
+![Chat-Overlay-for-OBS](pics/4.JPG) 
 
 ### 4. Add the Overlay as an OBS Browser Source
 - Add a Browser source: In OBS's Sources dock, click + → Browser.
