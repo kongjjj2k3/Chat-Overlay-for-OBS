@@ -18,7 +18,7 @@
 ---
 
 ## Installation Method
-1. Install Python 3.11 and Configure OBS on Windows 10
+# 1. Install Python 3.11 and Configure OBS on Windows 10
 - Built-in Python scripting support in OBS Studio generally requires a matching 64-bit Python build (Python 3.11.x x64 is recommended).
 
 - Install Python 3.11 (64-bit): Download the Python 3.11.x (64-bit) Windows installer from the official Python website and run it. Be sure to check Add python.exe to PATH during setup. Afterward, restarting your PC or OBS is recommended so environment variables and dynamic link libraries take effect.
