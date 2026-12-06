@@ -26,3 +26,4 @@
 - Set the Python path in OBS: Open OBS Studio and click Tools → Scripts in the top menu bar. Switch to the Python Settings tab at the top, and under Python Install Path, select your newly installed Python 3.11 folder (for example, C:\Users\kongjjj\AppData\Local\Programs\Python\Python311 or your custom installation directory).
 
 - Verification: The path field displays a valid Python 3.11 path with no version-incompatibility warnings.
+![Chat-Overlay-for-OBS](pics/1.JPG) 
