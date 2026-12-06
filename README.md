@@ -57,3 +57,5 @@
 - Set dimensions: Configure Width and Height to match your layout (for example, 1920 × 1080 or adjusted to your scene), and leave the remaining options at their defaults.
   
 ![Chat-Overlay-for-OBS](pics/3.JPG) 
+
+![Chat-Overlay-for-OBS](pics/5.png) 
