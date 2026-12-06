@@ -23,7 +23,7 @@
 
 - Install Python 3.11 (64-bit): Download the Python 3.11.x (64-bit) Windows installer from the official Python website and run it. Be sure to check Add python.exe to PATH during setup. Afterward, restarting your PC or OBS is recommended so environment variables and dynamic link libraries take effect.
 
-- Set the Python path in OBS: Open OBS Studio and click Tools → Scripts in the top menu bar. Switch to the Python Settings tab at the top, and under Python Install Path, select your newly installed Python 3.11 folder (for example, C:\Users\Your UserName\AppData\Local\Programs\Python\Python311 or your custom installation directory).
+- Set the Python path in OBS: Open OBS Studio and click Tools → Scripts in the top menu bar. Switch to the Python Settings tab at the top, and under Python Install Path, select your newly installed Python 3.11 folder (for example, C:\Users\YourUserName\AppData\Local\Programs\Python\Python311 or your custom installation directory).
 
 - Verification: The path field displays a valid Python 3.11 path with no version-incompatibility warnings.
 
