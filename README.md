@@ -51,7 +51,7 @@
 ### 4. Add the Overlay as an OBS Browser Source
 - Add a Browser source: In OBS's Sources dock, click + → Browser.
 
-- Enter the URL: Set URL to [http://127.0.0.1:8027/chat.html](http://127.0.0.1:8027/chat.html) (if you just updated local-config.js, check or click Refresh cache of current page or restart OBS).
+- Enter the URL: Set URL to [http://127.0.0.1:8027/chat.html](http://127.0.0.1:8027/chat.html) *(If you just updated local-config.js, check or click Refresh cache of current page or restart OBS)*.
 
 - Set dimensions: Configure Width and Height to match your layout (for example, 1920 × 1080 or adjusted to your scene), and leave the remaining options at their defaults.
   
