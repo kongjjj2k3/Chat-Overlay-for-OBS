@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Chat Overlay for OBS</h1>
+<h1>𝗖𝗵𝗮𝘁 𝗢𝘃𝗲𝗿𝗹𝗮𝘆 𝗳𝗼𝗿 𝗢𝗕𝗦</h1>
 
 *Self-host Youtube/Twitch/Kick Chat overlay for OBS using Python.*
 <br><br>
