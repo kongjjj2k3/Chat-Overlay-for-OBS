@@ -58,3 +58,5 @@
 ![Chat-Overlay-for-OBS](pics/3.JPG) 
 
 ![Chat-Overlay-for-OBS](pics/5.png) 
+
+![Chat-Overlay-for-OBS](pics/6.JPG) 
